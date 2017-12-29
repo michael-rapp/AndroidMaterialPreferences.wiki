@@ -12,3 +12,15 @@ The following getter and setter methods are provided in order to specify the pro
 | `getNumberOfDigits():int` `setNumberOfDigits(int):void`                 | Returns or sets the number of digits of the numbers, the preference allows to choose.                                                                                | `4`             | The number of digits must be at least 1.                                          |
 | `getMaxNumber():int` `setMaxNumber(int):void`                           | Returns or sets the maximum number, the preference allows to choose.                                                                                                 | `10`            | The maximum number must be greater than the minimum number.                       |
 | `getUnit():CharSequence` `setUnit(CharSequence):void` `setUnit(int):void` | Returns or sets the unit, which is appended to the preference's currently chosen number for textual representation. It the unit is set to null, no unit is appended. | null          |  none                                                                             |
+
+## 8.2 XML attributes
+
+As an alternative to the setter methods, which have been shown in the previous section, various XML attributes can be used. The following attributes are available.
+
+| XML attribute            | Description                                                                                                                          | Format  |
+|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------|---------|
+| `android:defaultValue`     | The default number of the preference.                                                                                                | `integer` |
+| `custom:useInputMethod`    | Whether it should be possible to enter a number by using the keyboard, or not.                                                       | `boolean` |
+| `custom:wrapSelectorWheel` | Whether the NumberPicker's selector wheel should be wrapped, or not.                                                                 | `boolean` |
+| `custom:numberOfDigits`    | Whether the NumberPicker's selector wheel should be wrapped, or not.                                                                 | `integer` |
+| `custom:unit`              | The unit, which is appended to the preference's current number for textual representation. If the unit is null, no unit is appended. | `string`  |
