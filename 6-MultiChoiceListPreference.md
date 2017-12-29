@@ -11,3 +11,14 @@ The following table shows the getter and setter methods, which are provided in o
 | `getEntries():CharSequence[]` `setEntries(CharSequence[]):void` `setEntries(int):void`                                                                  | Returns or sets the entries, which are shown in the preference's list.                                                                                               | `[]`            | The array may not be null. If the array is specified as a resource ID, the ID must correspond to a valid array resource. |
 | `getEntryValues():CharSequence[]` `setEntryValues(CharSequence[]):void` `setEntryValues(int):void`                                                      | Returns or sets the values, which correspond to the entries, which are shown in the preference's list.                                                               | `[]`            | The array may not be null. If the array is specified as a resource ID, the ID must correspond to a valid array resource. |
 | `getSelectedEntries():CharSequence[]`                                                                                                               | Returns the entries, which correspond to the currently selected values.                                                                                              | `null`          | none                                                                                                                     |
+
+## 6.2 XML attributes
+
+As an alternative to using the setter methods, which have been discussed in the previous section, XML attributes can be used to specify the properties of a `MultiChoiceListPreference` in a XML resouce. The following attributes are available.
+
+| XML attribute          | Description                                                                            | Format    |
+|------------------------|----------------------------------------------------------------------------------------|-----------|
+| `android:defaultValue`   | A string array which contains the values, which should be selected by default.         | `reference` |
+| `custom:dialogItemColor` | The color of the items of the preference's dialog.                                     | `color`     |
+| `android:entries`        | The entries, which are shown in the preference's list.                                 | `reference` |
+| `android:entryValues`    | The values, which correspond to the entries, which are shown in the preference's list. | `reference` |
