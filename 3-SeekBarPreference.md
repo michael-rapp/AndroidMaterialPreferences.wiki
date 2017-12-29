@@ -4,6 +4,10 @@ The preference, which is implemented in the class `SeekBarPreference`, does prov
 
 When a `SeekBarPreference` is instantiated programmatically, its properties can be set or retrieved by using the setter and getter methods, which are listed in the table below. As the class is extended from the class `DialogPreference`, the methods, which have been already discussed in the previous section, are also available.
 
+## 3.2. XML attributes
+
+If a `SeekBarPreference` is created by beeing specified within a XML resource file, XML attributes can be used to customize the preference's behaviour and appearance. Besides the inherited attributes, which are defined by the Android API, the library does provide various custom attributes, which can be used to set the same attributes as the setter methods mentioned in the previous section. The custom attributes, respectively the inherited attributes, whose semantic is modified by the library, are defined within the file `/res/values/attrs.xml`. In the following two sections all custom attributes and the most important inherited attributes will be introduced. The following table shows the custom attributes of the preference.
+
 | XML attribute                 | Description                                                                                                                                                                       | Format  |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | `android:defaultValue`          | The preference's default value. If a step size is set, the value will be eventually rounded.                                                                                      | `float`   |
