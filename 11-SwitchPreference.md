@@ -4,6 +4,15 @@ The class `SwitchPreference` is an alternative implementation of the Android SDK
 
 The following getter and setter methods are provided by a `SwitchPreference`.
 
+| Getter and setter methods                                                                      | Description                                                                                                            | Default value | Restrictions                                                                                     |
+|------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|---------------|--------------------------------------------------------------------------------------------------|
+| `getSummaryOn():CharSequence` `setSummaryOn(CharSequence):void` `setSummaryOn(int):void`             | Returns or sets the summary, which is shown when the preference is checked.                                            | `null`          | If the summary is specified as a resource ID, the ID must correspond to a valid string resource. |
+| `getSummaryOff():CharSequence` `setSummaryOff(CharSequence):void` `setSummaryOff(int):void`          | Returns or sets the summary, which is shown when the preference is not checked.                                        | `null`          | If the summary is specified as a resource ID, the ID must correspond to a valid string resource. |
+| `getDisableDependentsState():boolean` `setDisableDependentsState(boolean):void`                    | Returns or sets, whether dependent preferences are disabled when the preference is checked, or when it is not checked. | `false`         | none                                                                                             |
+| `getSwitchTextOn():CharSequence` `setSwitchTextOn(CharSequence):void` `setSwitchTextOn(int):void`    | Returns or sets the text, which is displayed on the preference's switch when it is checked.                            | `null`          | If the text is specified as a resource ID, the ID must correspond to a valid string resource.    |
+| `getSwitchTextOff():CharSequence` `setSwitchTextOff(CharSequence):void` `setSwitchTextOff(int):void` | Returns or sets the text, which is displayed on the preference's switch when it is not checked.                        | `null`          | If the text is specified as a resource ID, the ID must correspond to a valid string resource.    |
+| `isChecked():boolean` `setChecked(boolean):void`                                                   | Returns or sets, whether the preference is checked, or not. If a value is set, it is instantly persisted.              | `false`         | none                                                                                             |
+
 ## 11.2 XML attributes
 
 Instead of previously shown getter and setter methods, the following XML attributes can be used in order to specify the properties of a `SwitchPreference`.
