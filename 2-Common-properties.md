@@ -67,3 +67,9 @@ If a preference is created by beeing specified within a XML resource file, XML a
 | `custom:dialogMaxHeight`                                                                                                                        | The maximum height of the preference's dialog.                                                                                   | `dimension`          |
 | `custom:dialogMarginLeft` `custom:dialogMarginTop` `custom:dialogMarginRight` `custom:dialogMarginBottom`                                             | The margin of the preference's dialog.                                                                                           | `dimension`          |
 | `custom:dialogFitsSystemWindowsLeft` `custom:dialogFitsSystemWindowsTop` `custom:dialogFitsSystemWindowsRight` `custom:dialogFitsSystemWindowsBottom` | Whether the preference's dialog should account for system screen decorations such as the status bar and inset its content.       | `boolean`            |
+
+For using the custom attributes (with the prefix custom:) within a XML resource file, the following namespace has to be added to the root node of the XML file:
+
+```xml
+xmlns:custom="http://schemas.android.com/apk/res-auto"
+```
