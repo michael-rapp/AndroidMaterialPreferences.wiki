@@ -25,3 +25,21 @@ The class `ColorPalettePreference` provides the following getter and setter meth
 ## 10.2 XML attributes
 
 As an alternative to using the setter methods mentioned above, the following XML attributes can be used to set the properties of a `ColorPalettePreference`.
+
+| XML attribute                   | Description                                                                                                        | Format    |
+|---------------------------------|--------------------------------------------------------------------------------------------------------------------|-----------|
+| `custom:showPreview`              | Whether a preview of the currently persisted color should be shown at the right edge of the preference.            | `boolean`   |
+| `custom:previewSize`              | The size of the preview, which is shown at the right edge of the preference.                                       | `dimension` |
+| custom:previewShape             | The shape of the preview, which is shown at the right edge of the preference.                                      | `enum`      |
+| `custom:previewBorderWidth`       | The border width of the preview, which is shown at the right edge of the preference.                               | `dimension` |
+| `custom:previewBorderColor`       | The border color of the preview, which is shown at the right edge of the preference.                               | `color`     |
+| `custom:previewBackground`        | The background of the preview, which is shown at the right edge of the preference.                                 | `reference` |
+| `custom:colorFormat`              | The format, which is used to print a textual representation of the preference's color.                             | `enum`      |
+| `custom:dialogPreviewSize`        | The size of the previews, which are shown in the preference's dialog.                                              | `dimension` |
+| `custom:dialogPreviewShape`       | The shape of the previews, which are shown in the preference's dialog.                                             | `enum`      |
+| `custom:dialogPreviewBorderWidth` | The border width of the previews, which are shown in the preference's dialog.                                      | `dimension` |
+| `custom:dialogPreviewBorderColor` | The border color of the previews, which are shown in the preference's dialog.                                      | `color`     |
+| `custom:dialogPreviewBackground`  | The background of the previews, which are shown in the preference's dialog.                                        | `reference` |
+| `custom:numberOfColumns`          | The number of columns of the grid, which is used to show the previews, which are shown in the preference's dialog. | `integer`   |
+| `custom:colorPalette`             | The colors, the preference allows to choose.                                                                       | `reference` |
+| `android:defaultValue`            | The default color of the preference.                                                                               | `color`     |
